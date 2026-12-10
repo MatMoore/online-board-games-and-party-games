@@ -47,6 +47,7 @@ These websites contain multiple games.
 | [Board game clock](https://clock.mattle.online/) | Free tool | |
 | [Google Slides](https://docs.google.com/presentation/d/1lf0O4y_WJ5p9v4u_LykQrApLXJGO5vnbgBJoXtfo1To/edit) (or [Google Drawings](https://docs.google.com/drawings)) | Free collaboration tool | A low tech solution that can work if the game isn't available anywhere else. |
 | [Gidd.io](https://gidd.io) | Free to play | Multiple Games like UNO, Yatzy, Categories and GeoGuess|
+| [Playmiz](https://playmiz.com/en/) | Free to play | Voice chat built into every table, so no separate call is needed. Iranian card games (Hokm, Pasur, Shelem), backgammon, Ludo, Mafia and word games. Bots fill empty seats. English and Persian. |
 
 
 ## Free group games
