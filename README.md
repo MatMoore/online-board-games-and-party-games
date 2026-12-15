@@ -47,6 +47,7 @@ These websites contain multiple games.
 | [Board game clock](https://clock.mattle.online/) | Free tool | |
 | [Google Slides](https://docs.google.com/presentation/d/1lf0O4y_WJ5p9v4u_LykQrApLXJGO5vnbgBJoXtfo1To/edit) (or [Google Drawings](https://docs.google.com/drawings)) | Free collaboration tool | A low tech solution that can work if the game isn't available anywhere else. |
 | [Gidd.io](https://gidd.io) | Free to play | Multiple Games like UNO, Yatzy, Categories and GeoGuess|
+| [Tavernly](https://tavernly.io/?utm_source=GitHub) | Free to play | Board, card and dice games. No account needed. Play by link, or with bots in empty seats. |
 
 
 ## Free group games
