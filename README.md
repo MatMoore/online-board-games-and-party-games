@@ -47,6 +47,7 @@ These websites contain multiple games.
 | [Board game clock](https://clock.mattle.online/) | Free tool | |
 | [Google Slides](https://docs.google.com/presentation/d/1lf0O4y_WJ5p9v4u_LykQrApLXJGO5vnbgBJoXtfo1To/edit) (or [Google Drawings](https://docs.google.com/drawings)) | Free collaboration tool | A low tech solution that can work if the game isn't available anywhere else. |
 | [Gidd.io](https://gidd.io) | Free to play | Multiple Games like UNO, Yatzy, Categories and GeoGuess|
+| [Play Face to Face](https://www.playfacetoface.com/) | Free to play | Card, board and party games such as Big Two, Mahjong, Chess and Who Am I?. Share a room link, no sign-up. Optional video chat. |
 
 
 ## Free group games
