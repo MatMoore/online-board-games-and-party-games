@@ -144,6 +144,7 @@ These games are best if at least one person knows the game already and can expla
 - [The Wiki Game](https://www.thewikigame.com/)
 - [Lies game](https://liesgame.com/)
 - [GeoGuessr](https://www.geoguessr.com/)
+- [Daily Japan Tea Map Quiz](https://www.prefecturestea.com/daily-japan-tea-map-quiz) - free daily browser geography puzzle (no signup) where players guess a mystery Japanese tea-growing prefecture in 5 clues using distance, compass direction, and regional clues; easy to play together over screen share or compare daily scores
 
 ## Contribute to this list
 1. [Edit this file](https://github.com/MatMoore/online-board-games-and-party-games/edit/master/README.md)
