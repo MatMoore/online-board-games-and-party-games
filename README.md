@@ -120,6 +120,7 @@ These games are best if at least one person knows the game already and can expla
 | [Conquer Club](https://www.conquerclub.com/) (Risk) | | 2-6 | [https://boardgamegeek.com/boardgame/181/risk](https://boardgamegeek.com/boardgame/181/risk)|
 | [Secret Hitler](https://secret.ethanl.ee/) | [Secret Hitler](https://secrethitler.io/) | 5-10 | [https://boardgamegeek.com/boardgame/188834/secret-hitler](https://boardgamegeek.com/boardgame/188834/secret-hitler) |
 | [Set](https://setwithfriends.com/) | | 1-12 | [https://boardgamegeek.com/boardgame/1198/set](https://boardgamegeek.com/boardgame/1198/set)|
+| [PlaySequence (AlignFive)](https://playsequence.app/private-rooms) (Sequence-style card and board game) | | 2-12 | |
 | [Colonist](https://colonist.io/) or [Catan Universe](https://catanuniverse.com/game/) (Settlers of Catan) || 3-4 | [https://boardgamegeek.com/boardgame/13/catan](https://boardgamegeek.com/boardgame/13/catan) |
 | [Shadow Hunters](http://www.shadowhunters.live/) | | 4-8 | [https://boardgamegeek.com/boardgame/24068/shadow-hunters](https://boardgamegeek.com/boardgame/24068/shadow-hunters)
 | [Spendee](https://spendee.mattle.online/welcome) (Splendor) | | 2-4 | [https://boardgamegeek.com/boardgame/148228/splendor](https://boardgamegeek.com/boardgame/148228/splendor) |
