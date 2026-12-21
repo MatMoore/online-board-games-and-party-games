@@ -121,6 +121,7 @@ These games are best if at least one person knows the game already and can expla
 | [Secret Hitler](https://secret.ethanl.ee/) | [Secret Hitler](https://secrethitler.io/) | 5-10 | [https://boardgamegeek.com/boardgame/188834/secret-hitler](https://boardgamegeek.com/boardgame/188834/secret-hitler) |
 | [Set](https://setwithfriends.com/) | | 1-12 | [https://boardgamegeek.com/boardgame/1198/set](https://boardgamegeek.com/boardgame/1198/set)|
 | [Colonist](https://colonist.io/) or [Catan Universe](https://catanuniverse.com/game/) (Settlers of Catan) || 3-4 | [https://boardgamegeek.com/boardgame/13/catan](https://boardgamegeek.com/boardgame/13/catan) |
+| [Parley](https://parley.ing/) (settle and trade on a hex map) || 2-6 ||
 | [Shadow Hunters](http://www.shadowhunters.live/) | | 4-8 | [https://boardgamegeek.com/boardgame/24068/shadow-hunters](https://boardgamegeek.com/boardgame/24068/shadow-hunters)
 | [Spendee](https://spendee.mattle.online/welcome) (Splendor) | | 2-4 | [https://boardgamegeek.com/boardgame/148228/splendor](https://boardgamegeek.com/boardgame/148228/splendor) |
 | [Spyfall](https://www.spyfall.app/) | [Spyfall](https://spyfall.adrianocola.com/) | 3-8 | [https://boardgamegeek.com/boardgame/166384/spyfall](https://boardgamegeek.com/boardgame/166384/spyfall) |
