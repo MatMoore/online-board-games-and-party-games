@@ -47,6 +47,7 @@ These websites contain multiple games.
 | [Board game clock](https://clock.mattle.online/) | Free tool | |
 | [Google Slides](https://docs.google.com/presentation/d/1lf0O4y_WJ5p9v4u_LykQrApLXJGO5vnbgBJoXtfo1To/edit) (or [Google Drawings](https://docs.google.com/drawings)) | Free collaboration tool | A low tech solution that can work if the game isn't available anywhere else. |
 | [Gidd.io](https://gidd.io) | Free to play | Multiple Games like UNO, Yatzy, Categories and GeoGuess|
+| [Whichoo](https://whichoo.com/) | Free to play | Would You Rather, Never Have I Ever and This or That. No multiplayer rooms: one person shares their screen on the call. |
 
 
 ## Free group games
